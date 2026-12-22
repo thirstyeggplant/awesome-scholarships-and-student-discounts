@@ -49,6 +49,7 @@ Applying for a scholarship is always free: a site or a person that charges a fee
 
 - [Opportunity Desk](https://opportunitydesk.org) - Scholarships, fellowships and competitions open to people worldwide.
 - [Scholars4Dev](https://www.scholars4dev.com) - Scholarships for students from developing countries.
+- [Insurab Scholarships](https://insurab.com/scholarships/) - Fully funded scholarships for international applicants, with deadlines and notes on what each award actually covers.
 - [The Scholarship Hub](https://www.thescholarshiphub.org.uk) - Scholarships and bursaries for students in the United Kingdom.
 
 ## Student discounts
