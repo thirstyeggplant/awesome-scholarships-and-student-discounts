@@ -22,6 +22,7 @@ Applying for a scholarship is always free: a site or a person that charges a fee
 - [Niche scholarships](https://www.niche.com/colleges/scholarships/) - Scholarships by category, beside reviews of colleges.
 - [Appily](https://www.appily.com/scholarships) - Scholarship and college matching, once called Cappex.
 - [CareerOneStop scholarship finder](https://www.careeronestop.org/toolkit/training/find-scholarships.aspx) - The American labor department's list of thousands of awards.
+- [Scholarship Luach](https://chumzygood.github.io/jewish-scholarships/) - A free directory of scholarships open to Jewish students from U.S. federations, foundations and community funds, sorted by upcoming deadline.
 
 ## Government aid
 
